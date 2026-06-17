@@ -1,0 +1,6 @@
+101|Programming Fundamentals|Berny|20
+102|C++|Cherry|26
+103|Applied Physica|Henry|5
+104|English|James|10
+105|Civics|Hursh|20
+106|DLD|Nurter|10
